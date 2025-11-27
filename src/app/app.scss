@@ -1,0 +1,15 @@
+.card {
+  width: 800px;
+  margin: 100px auto 0;
+  padding: 32px 16px;
+
+  &-form {
+    display: flex;
+    flex-direction: column;
+
+    & .label,
+    & .button {
+      text-transform: capitalize;
+    }
+  }
+}
