@@ -1,6 +1,6 @@
 <mat-card class="card" appearance="outlined">
   <h2>Login</h2>
-  <form class="card-form">
+  <form class="card-form" (submit)="onSubmit()">
     <mat-form-field class="card-field">
       <mat-label class="label">email</mat-label>
       <input [field]="loginForm.email" matInput type="email" autocomplete="email" placeholder="Enter your email" />
