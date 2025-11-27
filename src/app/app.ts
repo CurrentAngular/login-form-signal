@@ -4,8 +4,8 @@ import { Component, signal } from '@angular/core';
   selector: 'lf-root',
   imports: [],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrl: './app.scss',
 })
 export class App {
-  protected readonly title = signal('login-form-signal');
+  //
 }
