@@ -1,4 +1,3 @@
-import { JsonPipe } from '@angular/common';
 import { Component, inject, signal } from '@angular/core';
 import { customError, email, Field, form, required, schema, submit } from '@angular/forms/signals';
 import { MatButtonModule } from '@angular/material/button';
@@ -24,7 +23,7 @@ export const loginFormSchema = schema<LoginFormModel>((rootPath) => {
 
 @Component({
   selector: 'lf-root',
-  imports: [MatFormFieldModule, MatInputModule, MatCardModule, MatButtonModule, Field, JsonPipe],
+  imports: [MatFormFieldModule, MatInputModule, MatCardModule, MatButtonModule, Field],
   templateUrl: './app.html',
   styleUrl: './app.scss',
   providers: [LoginService],
