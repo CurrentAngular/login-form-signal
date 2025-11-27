@@ -3,6 +3,10 @@
   margin: 100px auto 0;
   padding: 32px 16px;
 
+  &-field {
+    margin-bottom: 16px;
+  }
+
   &-form {
     display: flex;
     flex-direction: column;

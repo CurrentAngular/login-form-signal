@@ -1,16 +1,27 @@
 <mat-card class="card" appearance="outlined">
   <h2>Login</h2>
   <form class="card-form">
-    <mat-form-field>
+    <mat-form-field class="card-field">
       <mat-label class="label">email</mat-label>
       <input [field]="loginForm.email" matInput type="email" autocomplete="email" placeholder="Enter your email" />
+      @if(loginForm.email().touched()) {
+      @for (error of loginForm.email().errors(); track error.kind) {
+      <mat-error>{{ error.message }}</mat-error>
+      }
+      }
     </mat-form-field>
-    <mat-form-field>
+    <mat-form-field class="card-field">
       <mat-label class="label">password</mat-label>
       <input [field]="loginForm.password" matInput type="password" autocomplete="current-password"
         placeholder="Enter your password" />
+      @if(loginForm.password().touched()) {
+      @for(error of loginForm.password().errors(); track error.kind) {
+      <mat-error>{{ error.message }}</mat-error>
+      }
+      }
     </mat-form-field>
-    <button class="button" matButton="outlined" type="submit">login</button>
+    <button [disabled]="loginForm().invalid() || loginForm().submitting()" class="button" matButton="outlined"
+      type="submit">login</button>
   </form>
 </mat-card>
 <hr />

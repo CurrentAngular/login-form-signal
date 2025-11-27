@@ -1,6 +1,6 @@
 import { JsonPipe } from '@angular/common';
 import { Component, signal } from '@angular/core';
-import { email, Field, form } from '@angular/forms/signals';
+import { email, Field, form, required } from '@angular/forms/signals';
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
 import { MatFormFieldModule } from '@angular/material/form-field';
@@ -23,5 +23,10 @@ export class App {
     password: '',
   });
 
-  protected loginForm = form<LoginFormModel>(this.loginFormModel);
+  protected loginForm = form<LoginFormModel>(this.loginFormModel, (rootPath) => {
+    required(rootPath.email, { message: 'Enter an email' });
+    email(rootPath.email, { message: 'Enter a right email' });
+
+    required(rootPath.password, { message: 'Enter a password' });
+  });
 }
