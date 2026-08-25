@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { LoginFormModel } from './app';
+import { LoginFormModel } from './login-form.model';
 import { delay, of, throwError } from 'rxjs';
 
 const flag = false;
