@@ -6,12 +6,7 @@ import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
 import { LoginService } from './login.service';
 import { firstValueFrom } from 'rxjs';
-
-// Модель формы
-export interface LoginFormModel {
-  readonly email: string;
-  readonly password: string;
-}
+import { LoginFormModel } from './login-form.model';
 
 // Предопределенная схема валидации для формы
 export const loginFormSchema = schema<LoginFormModel>((rootPath) => {
